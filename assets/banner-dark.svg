@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none">
+  <defs>
+    <pattern id="diag-hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 8l8-8M7 9l2-2" stroke="#27272a" stroke-width="1" />
+    </pattern>
+    <pattern id="iso-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 7l7-7M6 8l2-2" stroke="#2e2e33" stroke-width="0.9" />
+    </pattern>
+    <clipPath id="banner-clip">
+      <rect x="1" y="1" width="878" height="218" />
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="219" fill="#09090b" stroke="#27272a" />
+
+  <!-- Top & bottom architectural hatch strips -->
+  <rect x="1" y="1" width="878" height="20" fill="url(#diag-hatch)" />
+  <line x1="0" y1="21.5" x2="880" y2="21.5" stroke="#27272a" />
+  <rect x="1" y="199" width="878" height="20" fill="url(#diag-hatch)" />
+  <line x1="0" y1="198.5" x2="880" y2="198.5" stroke="#27272a" />
+
+  <!-- Vertical rail separating text from isometric mark -->
+  <line x1="510" y1="22" x2="510" y2="198" stroke="#27272a" stroke-dasharray="3 3" />
+
+  <!-- Isometric construction guides & SK mark -->
+  <g clip-path="url(#banner-clip)">
+    <g stroke="#27272a" stroke-width="0.9" stroke-dasharray="3 2">
+      <line x1="630.33" y1="44.25" x2="818.69" y2="153" />
+      <line x1="567.54" y1="80.5" x2="755.9" y2="189.25" />
+      <line x1="705.67" y1="44.25" x2="554.98" y2="131.25" />
+      <line x1="818.69" y1="109.5" x2="668" y2="196.5" />
+    </g>
+    
+    <path d="M668 68.22 L656.07 75.11 L656.07 88.11 L668 81.22 Z" fill="#16161a" />
+    <path d="M700.02 86.71 L668 68.22 L668 81.22 L700.02 99.71 Z" fill="#101013" />
+    <path d="M713.21 79.1 L700.02 86.71 L700.02 99.71 L713.21 92.1 Z" fill="#16161a" />
+    <path d="M662.35 93.24 L630.33 74.75 L630.33 87.75 L662.35 106.24 Z" fill="#101013" />
+    <path d="M650.42 115.35 L605.21 89.25 L605.21 102.25 L650.42 128.35 Z" fill="#101013" />
+    <path d="M688.09 93.6 L650.42 115.35 L650.42 128.35 L688.09 106.6 Z" fill="#16161a" />
+    <path d="M668 53 L713.21 79.1 L700.02 86.71 L668 68.22 L656.07 75.11 L688.09 93.6 L650.42 115.35 L605.21 89.25 L618.4 81.64 L650.42 100.13 L662.35 93.24 L630.33 74.75 Z" fill="#09090b" />
+    <path d="M668 53 L713.21 79.1 L700.02 86.71 L668 68.22 L656.07 75.11 L688.09 93.6 L650.42 115.35 L605.21 89.25 L618.4 81.64 L650.42 100.13 L662.35 93.24 L630.33 74.75 Z" fill="url(#iso-hatch)" />
+    <path d="M668 53 L713.21 79.1 L700.02 86.71 L668 68.22 L656.07 75.11 L688.09 93.6 L650.42 115.35 L605.21 89.25 L618.4 81.64 L650.42 100.13 L662.35 93.24 L630.33 74.75 Z M713.21 92.1 L700.02 99.71 M713.21 79.1 L713.21 92.1 M700.02 86.71 L700.02 99.71 M700.02 99.71 L668 81.22 M700.02 86.71 L700.02 99.71 M668 68.22 L668 81.22 M668 81.22 L656.07 88.11 M668 68.22 L668 81.22 M656.07 75.11 L656.07 88.11 M688.09 106.6 L650.42 128.35 M688.09 93.6 L688.09 106.6 M650.42 115.35 L650.42 128.35 M650.42 128.35 L605.21 102.25 M650.42 115.35 L650.42 128.35 M605.21 89.25 L605.21 102.25 M662.35 106.24 L630.33 87.75 M662.35 93.24 L662.35 106.24 M630.33 74.75 L630.33 87.75" fill="none" stroke="#52525b" stroke-width="0.9" stroke-linejoin="round" />
+  
+    
+    <path d="M740.2 94.69 L715.09 109.19 L715.09 122.19 L740.2 107.69 Z" fill="#16161a" />
+    <path d="M780.39 117.89 L723.88 120.79 L723.88 133.79 L780.39 130.89 Z" fill="#16161a" />
+    <path d="M703.16 116.07 L677.42 130.94 L677.42 143.94 L703.16 129.07 Z" fill="#16161a" />
+    <path d="M677.42 130.94 L664.23 123.32 L664.23 136.32 L677.42 143.94 Z" fill="#101013" />
+    <path d="M723.88 120.79 L718.23 154.5 L718.23 167.5 L723.88 133.79 Z" fill="#16161a" />
+    <path d="M718.23 154.5 L701.28 144.71 L701.28 157.71 L718.23 167.5 Z" fill="#101013" />
+    <path d="M727.02 87.08 L740.2 94.69 L715.09 109.19 L764.06 108.46 L780.39 117.89 L723.88 120.79 L718.23 154.5 L701.28 144.71 L703.16 116.07 L677.42 130.94 L664.23 123.32 Z" fill="#09090b" />
+    <path d="M727.02 87.08 L740.2 94.69 L715.09 109.19 L764.06 108.46 L780.39 117.89 L723.88 120.79 L718.23 154.5 L701.28 144.71 L703.16 116.07 L677.42 130.94 L664.23 123.32 Z" fill="url(#iso-hatch)" />
+    <path d="M727.02 87.08 L740.2 94.69 L715.09 109.19 L764.06 108.46 L780.39 117.89 L723.88 120.79 L718.23 154.5 L701.28 144.71 L703.16 116.07 L677.42 130.94 L664.23 123.32 Z M740.2 107.69 L715.09 122.19 M740.2 94.69 L740.2 107.69 M715.09 109.19 L715.09 122.19 M780.39 130.89 L723.88 133.79 M780.39 117.89 L780.39 130.89 M723.88 120.79 L723.88 133.79 M723.88 133.79 L718.23 167.5 M723.88 120.79 L723.88 133.79 M718.23 154.5 L718.23 167.5 M718.23 167.5 L701.28 157.71 M718.23 154.5 L718.23 167.5 M701.28 144.71 L701.28 157.71 M703.16 129.07 L677.42 143.94 M703.16 116.07 L703.16 129.07 M677.42 130.94 L677.42 143.94 M677.42 143.94 L664.23 136.32 M677.42 130.94 L677.42 143.94 M664.23 123.32 L664.23 136.32" fill="none" stroke="#52525b" stroke-width="0.9" stroke-linejoin="round" />
+  
+    <text x="854" y="186" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">30° ISO</text>
+  </g>
+
+  <!-- Compact SK pixel mark -->
+  <g transform="translate(36, 48)" fill="#fafafa">
+    <path d="M0 0h13v3.2H3.2v3.2H13v9.6H0v-3.2h9.8V9.6H0V0Z" />
+    <path d="M17.5 0h3.2v6.4L27 0h4.8l-7.2 7.6L31.8 16H27l-6.3-6.8V16h-3.2V0Z" />
+    <rect x="33.5" y="12.8" width="3.2" height="3.2" opacity="0.45" />
+  </g>
+  <text x="86" y="61" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em">@IMMENSE-BUILDER</text>
+
+  <!-- Display Name & Tagline -->
+  <text x="36" y="112" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.03em">Satyam Kumar</text>
+  <text x="36" y="141" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Dedicated to the cause of my projects!</text>
+
+  <!-- Bottom metadata strip -->
+  <circle cx="40" cy="172" r="3" fill="#22c55e" />
+  <text x="50" y="176" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">DELHI, IN  ·  IST (UTC+5:30)  ·  IMMENSE-BUILDER.GITHUB.IO</text>
+</svg>
