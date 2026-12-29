@@ -28,7 +28,7 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-editrim-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-editrim-light.svg" />
-          <img alt="editrim" src="./assets/card-editrim-light.svg" width="100%" />
+          <img alt="editrim" src="./assets/card-editrim-light.svg" width="420" />
         </picture>
       </a>
     </td>
@@ -37,7 +37,7 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-victory-ui-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-victory-ui-light.svg" />
-          <img alt="Victory UI" src="./assets/card-victory-ui-light.svg" width="100%" />
+          <img alt="Victory UI" src="./assets/card-victory-ui-light.svg" width="420" />
         </picture>
       </a>
     </td>
@@ -48,7 +48,7 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaultlock-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-vaultlock-light.svg" />
-          <img alt="VaultLock" src="./assets/card-vaultlock-light.svg" width="100%" />
+          <img alt="VaultLock" src="./assets/card-vaultlock-light.svg" width="420" />
         </picture>
       </a>
     </td>
@@ -57,7 +57,7 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/card-timecure-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/card-timecure-light.svg" />
-          <img alt="Timecure" src="./assets/card-timecure-light.svg" width="100%" />
+          <img alt="Timecure" src="./assets/card-timecure-light.svg" width="420" />
         </picture>
       </a>
     </td>
