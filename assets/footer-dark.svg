@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" fill="none">
+  <defs>
+    <pattern id="ft-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 7l7-7M6 8l2-2" stroke="#2e2e33" stroke-width="0.9" />
+    </pattern>
+    <linearGradient id="ft-fade" x1="0" y1="0" x2="0" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0.45" stop-color="#fafafa" stop-opacity="0" />
+      <stop offset="1" stop-color="#fafafa" stop-opacity="0.28" />
+    </linearGradient>
+    <clipPath id="ft-clip">
+      <rect x="1" y="1" width="878" height="120" />
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="121" fill="#09090b" stroke="#27272a" />
+  <g clip-path="url(#ft-clip)">
+    <g transform="translate(88, 22) scale(0.686)">
+      <path d="M1 1 H129 V33 H33 V65 H129 V161 H1 V129 H97 V97 H1 Z M161 1 H289 V161 H257 V97 H193 V161 H161 Z M193 33 V65 H257 V33 Z M321 1 H481 V33 H417 V161 H385 V33 H321 Z M513 1 H545 V65 H641 V1 H673 V97 H609 V161 H577 V97 H513 Z M705 1 H833 V161 H801 V97 H737 V161 H705 Z M737 33 V65 H801 V33 Z M865 1 H1025 V161 H993 V33 H961 V113 H929 V33 H897 V161 H865 Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#ft-hatch)" />
+      <path d="M1 1 H129 V33 H33 V65 H129 V161 H1 V129 H97 V97 H1 Z M161 1 H289 V161 H257 V97 H193 V161 H161 Z M193 33 V65 H257 V33 Z M321 1 H481 V33 H417 V161 H385 V33 H321 Z M513 1 H545 V65 H641 V1 H673 V97 H609 V161 H577 V97 H513 Z M705 1 H833 V161 H801 V97 H737 V161 H705 Z M737 33 V65 H801 V33 Z M865 1 H1025 V161 H993 V33 H961 V113 H929 V33 H897 V161 H865 Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#ft-fade)" />
+      <path d="M1 1 H129 V33 H33 V65 H129 V161 H1 V129 H97 V97 H1 Z M161 1 H289 V161 H257 V97 H193 V161 H161 Z M193 33 V65 H257 V33 Z M321 1 H481 V33 H417 V161 H385 V33 H321 Z M513 1 H545 V65 H641 V1 H673 V97 H609 V161 H577 V97 H513 Z M705 1 H833 V161 H801 V97 H737 V161 H705 Z M737 33 V65 H801 V33 Z M865 1 H1025 V161 H993 V33 H961 V113 H929 V33 H897 V161 H865 Z" fill="none" stroke="#52525b" stroke-width="1.4" opacity="0.55" />
+    </g>
+  </g>
+  <line x1="0" y1="92.5" x2="880" y2="92.5" stroke="#27272a" />
+  <text x="22" y="111" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">IMMENSE-BUILDER.GITHUB.IO  ·  INTERACTIVE SK MONOGRAM  ·  LIVE SYNC + GLOBAL IST CLOCK</text>
+  <text x="858" y="111" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">OPEN &#8599;</text>
+</svg>

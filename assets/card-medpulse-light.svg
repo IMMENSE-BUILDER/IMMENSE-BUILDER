@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="128" viewBox="0 0 420 128" fill="none">
+  <defs>
+    <pattern id="card-hatch-medpulse" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 1l2-2M0 7l7-7M6 8l2-2" stroke="#e4e4e7" stroke-width="0.9" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="127" fill="#ffffff" stroke="#e4e4e7" />
+  <rect x="1" y="1" width="418" height="28" fill="#fafafa" />
+  <rect x="1" y="1" width="418" height="28" fill="url(#card-hatch-medpulse)" opacity="0.35" />
+  <line x1="0" y1="29.5" x2="420" y2="29.5" stroke="#e4e4e7" />
+  <text x="16" y="19" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="500">05  //  FEATURED BUILD</text>
+  <rect x="352" y="7" width="52" height="16" fill="#f4f4f5" stroke="#e4e4e7" />
+  <circle cx="363" cy="15" r="2.5" fill="#16a34a" />
+  <text x="381" y="18.5" text-anchor="middle" fill="#09090b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500">LIVE</text>
+  <text x="16" y="59" fill="#09090b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.02em">MedPulse</text>
+  <text x="404" y="58" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">&#8599;</text>
+  <text x="16" y="81" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5">Full-stack Next.js TypeScript web app with Vitest suite on Vercel.</text>
+  <line x1="0" y1="98.5" x2="420" y2="98.5" stroke="#e4e4e7" stroke-dasharray="3 3" />
+  <text x="16" y="116" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">TypeScript · Next.js · Vitest · Vercel</text>
+</svg>

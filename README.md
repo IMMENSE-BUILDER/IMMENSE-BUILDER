@@ -15,9 +15,17 @@
   <a href="https://victoryui.vercel.app"><img alt="Victory UI live" src="https://img.shields.io/badge/live-Victory%20UI-16a34a?style=flat-square" /></a>
 </p>
 
-Independent builder in **Delhi** working across full-stack web apps, reusable React UI systems, 3D browser games, native Android utilities, and Rust desktop tools.
+<p align="center">
+  <a href="https://immense-builder.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+      <img alt="Overview and snapshot" src="./assets/overview-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-> Live-synced portfolio with an interactive `SK` monogram, real-time contribution graph, and global `IST` clock → **[immense-builder.github.io](https://immense-builder.github.io/)**
+Independent builder in **Delhi** working across full-stack web apps, reusable React UI systems, 3D browser games, native Android utilities, and Rust desktop tools.
 
 ### Featured builds
 
@@ -62,30 +70,55 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://medpulse-ai-snowy.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-medpulse-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-medpulse-light.svg" />
+          <img alt="MedPulse" src="./assets/card-medpulse-light.svg" width="420" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/IMMENSE-BUILDER/rust-and-ruin">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-rust-and-ruin-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-rust-and-ruin-light.svg" />
+          <img alt="Rust and Ruin" src="./assets/card-rust-and-ruin-light.svg" width="420" />
+        </picture>
+      </a>
+    </td>
+  </tr>
 </table>
 
-<details>
-  <summary>More public builds (3D games, web apps &amp; utilities)</summary>
+### More public builds
 
-  - **[Rust and Ruin](https://github.com/IMMENSE-BUILDER/rust-and-ruin)** — 3D top-down survival wave shooter in Godot 4.6 (GDScript, WebGL 2.0)
-  - **[Key Lento](https://github.com/IMMENSE-BUILDER/key-lento)** — Retro 2.5D open-world crime game in the browser (TypeScript, Three.js, Rapier)
-  - **[Beach Mafia](https://github.com/IMMENSE-BUILDER/beach-mafia)** — Procedural 3D isometric syndicate sim (TypeScript, Vite, Three.js)
-  - **[Gravelight](https://github.com/IMMENSE-BUILDER/gravelight)** — First-person coastal horde survival game (TypeScript, Three.js)
-  - **[Neon Syndicate Casino](https://github.com/IMMENSE-BUILDER/neon-syndicate-casino)** — Isometric 3D casino management tycoon (TypeScript, Three.js)
-  - **[Greenview Terrace](https://github.com/IMMENSE-BUILDER/thief-simulator-greenview)** — Isometric 3D stealth heist game (TypeScript, Three.js)
-  - **[MedPulse](https://github.com/IMMENSE-BUILDER/MedPulse)** — Next.js web app ([live](https://medpulse-ai-snowy.vercel.app))
-  - **[Study-Forge](https://github.com/IMMENSE-BUILDER/Study-Forge)** — Installable study PWA &amp; cheatsheet hub
-
-</details>
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| **[Key Lento](https://github.com/IMMENSE-BUILDER/key-lento)** | `TypeScript` · `Three.js` · `Rapier` | Retro 2.5D open-world crime game in the browser |
+| **[Beach Mafia](https://github.com/IMMENSE-BUILDER/beach-mafia)** | `TypeScript` · `Vite` · `Three.js` | Procedural 3D isometric beachfront syndicate simulator |
+| **[Gravelight](https://github.com/IMMENSE-BUILDER/gravelight)** | `TypeScript` · `Vite` · `Three.js` | First-person horde survival in a storm-bound relay station |
+| **[Neon Syndicate Casino](https://github.com/IMMENSE-BUILDER/neon-syndicate-casino)** | `TypeScript` · `Vite` · `Three.js` | Isometric 3D casino management & security tycoon |
+| **[Greenview Terrace](https://github.com/IMMENSE-BUILDER/thief-simulator-greenview)** | `TypeScript` · `Vite` · `Three.js` | Isometric 3D stealth heist game |
+| **[Study-Forge](https://github.com/IMMENSE-BUILDER/Study-Forge)** | `JavaScript` · `PWA` · `Cordova` | Installable study PWA & cheatsheet hub |
 
 ### Stack
 
-`TypeScript` · `JavaScript` · `Rust` · `Kotlin` · `GDScript` · `React` · `Next.js` · `Tailwind CSS` · `Vite` · `Three.js` · `Rapier` · `Godot 4.6` · `Android / Material 3` · `egui` · `Vercel`
-
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+    <img alt="Tech stack matrix" src="./assets/stack-light.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
-  <a href="https://immense-builder.github.io/">Explore the live-synced portfolio →</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/IMMENSE-BUILDER?tab=repositories">Browse all repositories</a>
+  <a href="https://immense-builder.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+      <img alt="Visit immense-builder.github.io" src="./assets/footer-light.svg" width="100%" />
+    </picture>
+  </a>
 </p>
