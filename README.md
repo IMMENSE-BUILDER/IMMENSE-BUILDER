@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://immense-builder.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-immense--builder.github.io-09090b?style=flat-square" /></a>
-  <a href="https://github.com/IMMENSE-BUILDER?tab=repositories"><img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FIMMENSE-BUILDER&amp;query=%24.public_repos&amp;label=public%20repos&amp;color=27272a&amp;style=flat-square" /></a>
+  <a href="https://github.com/IMMENSE-BUILDER?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/github-repositories-27272a?style=flat-square" /></a>
   <a href="https://editrim.vercel.app"><img alt="editrim live" src="https://img.shields.io/badge/live-editrim-16a34a?style=flat-square" /></a>
   <a href="https://victoryui.vercel.app"><img alt="Victory UI live" src="https://img.shields.io/badge/live-Victory%20UI-16a34a?style=flat-square" /></a>
 </p>
@@ -26,9 +26,9 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
     <td width="50%">
       <a href="https://editrim.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-editrim-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-editrim-light.svg" />
-          <img alt="editrim" src="./assets/card-editrim-light.svg" width="420" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-editrim-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-editrim-light.svg?v=2" />
+          <img alt="editrim" src="./assets/card-editrim-light.svg?v=2" width="420" />
         </picture>
       </a>
     </td>
@@ -46,18 +46,18 @@ Independent builder in **Delhi** working across full-stack web apps, reusable Re
     <td width="50%">
       <a href="https://github.com/IMMENSE-BUILDER/vaultlock">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaultlock-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-vaultlock-light.svg" />
-          <img alt="VaultLock" src="./assets/card-vaultlock-light.svg" width="420" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-vaultlock-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-vaultlock-light.svg?v=2" />
+          <img alt="VaultLock" src="./assets/card-vaultlock-light.svg?v=2" width="420" />
         </picture>
       </a>
     </td>
     <td width="50%">
       <a href="https://timecure.vercel.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-timecure-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-timecure-light.svg" />
-          <img alt="Timecure" src="./assets/card-timecure-light.svg" width="420" />
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-timecure-dark.svg?v=2" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/card-timecure-light.svg?v=2" />
+          <img alt="Timecure" src="./assets/card-timecure-light.svg?v=2" width="420" />
         </picture>
       </a>
     </td>
